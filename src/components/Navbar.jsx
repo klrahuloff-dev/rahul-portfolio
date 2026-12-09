@@ -22,10 +22,12 @@ const Navbar = () => {
                     </div>
                     {/*button */}
                     <div className='hidden md:block'>
-                        <button className='px-8 py-3 border border-red-700 rounded-full flex items-center gap-2 cursor-pointer  hover:bg-red-700 text-black hover:translate-y-1 transition duration-300'>
+                        <a className='px-8 py-3 border border-red-700 rounded-full flex items-center gap-2 cursor-pointer  hover:bg-red-700 text-black hover:translate-y-1 transition duration-300'
+                            href='Rahul-CV.pdf'
+                            download="Rahul-CV.pdf">
                             Resume
                             <FaArrowRight className=' text-sm ' />
-                        </button>
+                        </a>
                     </div>
                     {/*mobile button */}
                     <button className='md:hidden p-2' onClick={() => setOpen((prev) => !prev)}>
@@ -39,10 +41,12 @@ const Navbar = () => {
                     {navMenu.map((item, index) => (
                         <a key={index} href={`#${item}`} >{item}</a>
                     ))}
-                    <button className="px-3 py-2 bg-white text-black border flex items-center justify-center gap-2 border-black rounded-full hover:bg-black hover:text-white transition-all duration-300">
+                    <a className="px-3 py-2 bg-white text-black border flex items-center justify-center gap-2 border-black rounded-full hover:bg-black hover:text-white transition-all duration-300"
+                        href='Rahul-CV.pdf'
+                        download="Rahul-CV.pdf">
                         Resume
-                         <FaArrowRight className=' text-sm ' />
-                    </button>
+                        <FaArrowRight className=' text-sm ' />
+                    </a>
                 </div>
 
             )}
